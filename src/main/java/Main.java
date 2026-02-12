@@ -7,10 +7,18 @@ public class Main {
         while (true) {
             System.out.print("$ ");
 
-            String command = scanner.nextLine();
+            String userInput = scanner.nextLine();
+            String[] parts = userInput.split(" ", 2);
+            String command = parts[0];
+
 
             if (command.equals("exit")) {
                 break;
+            }
+
+            if (command.equals("echo")) {
+                System.out.println(parts[1]);
+                continue;
             }
 
             System.out.println(command + ": command not found");
