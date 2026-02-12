@@ -7,7 +7,7 @@ public class Main {
         while (true) {
             System.out.print("$ ");
 
-            String command = scanner.next();
+            String command = scanner.nextLine();
 
             if (command.equals("exit")) {
                 break;
